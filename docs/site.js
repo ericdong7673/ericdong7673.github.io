@@ -71,7 +71,7 @@ function timeline(parent,title,entries,id) {
   }
 }
 function publications(parent,isCV) {
-  if (!profile.publications.length) return;
+  if (isCV && !profile.publications.length) return;
   const group = section(parent,"Publications",isCV ? "" : "publications");
   for (const pub of profile.publications) {
     const row = element(group,"article","paper");
