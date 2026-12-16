@@ -1,0 +1,121 @@
+:root {
+  color-scheme: light;
+  --bg: #fff;
+  --ink: #162136;
+  --body: #354154;
+  --soft: #586780;
+  --line: #dfe5ed;
+  --blue: #1f60bf;
+  --tint: #eef5ff;
+  --tag: #c3d9f8;
+}
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --bg: #141921;
+  --ink: #f2f6fc;
+  --body: #d6dfed;
+  --soft: #adbbcd;
+  --line: #333d4c;
+  --blue: #87bcff;
+  --tint: #182942;
+  --tag: #304d75;
+}
+* {box-sizing:border-box}
+[hidden], .sun, [data-theme=dark] .moon {display:none!important}
+[data-theme=dark] .sun {display:block!important}
+body {margin:0; color:var(--body); background:var(--bg); font:16px/1.7 "Segoe UI",Arial,"Malgun Gothic",sans-serif; overflow-wrap:anywhere; word-break:keep-all}
+.wrap {width:min(920px,90%); margin:auto}
+a,button {color:var(--blue); text-decoration:none; transition:color .16s}
+button {font:inherit; border:0; padding:0; background:none; cursor:pointer}
+a:hover,summary:hover,.toolbar button:hover {text-decoration:underline; text-underline-offset:4px}
+:focus-visible {outline:2px solid var(--blue); outline-offset:4px}
+svg:not(.brand svg) {width:1.25em; height:1.25em; stroke:currentColor; fill:none; stroke-linecap:round; stroke-linejoin:round; stroke-width:1.8}
+header {position:sticky; top:0; z-index:2; background:var(--bg); border-bottom:1px solid var(--line)}
+.bar, nav, .links, .links a, .filter, footer, .toolbar, .brand, .resources {display:flex; align-items:center}
+.bar {height:66px; gap:26px}
+.brand {color:var(--ink); margin-right:auto}
+nav {gap:28px; height:100%; font-size:15px; font-weight:500}
+nav a {color:var(--body); height:100%; display:grid; align-items:center; position:relative}
+nav a:hover, nav a[aria-current], #theme:hover, .filter button:hover {color:var(--blue); text-decoration:none}
+nav a[aria-current]::after {content:""; position:absolute; bottom:-1px; width:100%; height:2px; background:var(--blue)}
+#theme {color:var(--ink); display:grid; place-items:center; height:40px; width:32px; font-size:17px}
+section {position:relative; scroll-margin-top:68px; padding:32px 0 39px; border-top:1px solid var(--line)}
+#about {display:flex; align-items:center; justify-content:space-between; gap:6%; padding:56px 0 48px; border:0}
+.portrait {width:26%; aspect-ratio:1; border-radius:50%; object-fit:cover; margin-right:1%}
+.intro {min-width:0; flex:1}
+h1,h2,h3 {margin:0; color:var(--ink); line-height:1.22}
+h1 {font-size:clamp(40px,4vw,50px); font-weight:650; letter-spacing:-.045em}
+h2 {font-size:29px; font-weight:600; margin-bottom:22px; letter-spacing:-.035em}
+h3 {font-size:20px; letter-spacing:-.018em; font-weight:600}
+p,ul {margin:0}
+.role {font-size:19px; color:var(--blue); margin-top:4px; letter-spacing:-.015em}
+.bio {margin-top:19px; line-height:1.85; letter-spacing:-.025em}
+.interests {display:flex; flex-wrap:wrap; list-style:none; padding:0; margin:18px 0 0; gap:8px}
+.interests li {border:1px solid var(--tag); color:var(--blue); background:var(--tint); border-radius:20px; padding:2px 12px; font-size:14px}
+.links {gap:10px 24px; flex-wrap:wrap; margin-top:23px}
+.links a {color:var(--ink); font-weight:500; gap:7px; font-size:15px}
+.links a:hover {color:var(--blue)}
+.timeline {display:grid; gap:12px; list-style:none; padding:0}
+.timeline li {display:grid; grid-template-columns:116px 1fr; align-items:baseline; gap:12px; font-size:15.5px}
+.date {color:var(--soft); font-size:15px; font-weight:500; font-variant-numeric:tabular-nums}
+.filter {position:absolute; right:0; top:34px; gap:20px}
+.filter button {font-size:14px; color:var(--soft); padding:3px 0; border-bottom:2px solid transparent}
+.filter button[aria-pressed=true] {color:var(--blue); border-color:var(--blue); font-weight:600}
+.grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px}
+.cover {width:100%; display:block; aspect-ratio:2.35; object-fit:cover; border-radius:9px; margin-bottom:16px}
+.project p {margin-top:6px; color:var(--soft); font-size:15px}
+.paper {display:flex; gap:25px; margin-top:24px; align-items:start}
+.teaser {width:24%; border-radius:6px}
+.info {min-width:0}
+.info p {margin-top:5px}
+.venue {color:var(--soft); font-style:italic}
+.resources {gap:16px; font-size:15px; font-weight:500}
+summary {cursor:pointer; color:var(--blue); font-size:15px}
+pre {white-space:pre-wrap; overflow-wrap:anywhere; font-size:14px}
+footer.wrap,.toolbar {justify-content:space-between; padding:22px 0; font-size:14px}
+footer.wrap {color:var(--soft); border-top:1px solid var(--line); margin-top:16px}
+#cv .links {margin-bottom:36px}
+#cv .grid {grid-template-columns:1fr; gap:18px}
+@media(max-width:740px) {
+  .bar,nav {gap:16px}
+  .bar {height:60px}
+  #about {gap:5%; padding:38px 0}
+  .portrait {width:28%; align-self:flex-start; margin:10px 0 0}
+  .role {font-size:17px}
+  .bio {font-size:15px}
+  .grid {gap:22px}
+  .timeline li {grid-template-columns:89px 1fr}
+}
+@media(max-width:600px) {
+  .wrap {width:89%}
+  #about {flex-direction:column-reverse; align-items:stretch; gap:16px}
+  .portrait {width:148px; align-self:center; margin:0}
+  .intro h1,.intro .role {text-align:center}
+  .intro .links,.intro .interests {justify-content:center}
+  .interests {gap:6px}
+  .interests li {padding:2px 9px; font-size:13px}
+  nav {gap:14px; font-size:14px}
+  .bar {gap:10px}
+  .brand svg {width:37px}
+  section {padding:26px 0 30px}
+  h2 {font-size:26px; margin-bottom:18px}
+  .filter {position:static; margin:-10px 0 18px}
+  .grid {grid-template-columns:1fr; gap:28px}
+  .timeline li {font-size:15px; grid-template-columns:78px 1fr; gap:8px}
+  .date {font-size:14px}
+  .paper {display:block}
+  .teaser {width:100%; margin-bottom:10px}
+}
+@media(max-width:450px) {
+  .brand {display:none}
+  nav {flex:1; justify-content:space-between; gap:5px}
+  #theme {width:26px}
+}
+@media print {
+  :root, :root[data-theme=dark] {color-scheme:light; --bg:white; --ink:black; --body:#222; --soft:#333; --blue:#174a83}
+  header,footer.wrap,.toolbar,.filter,summary {display:none}
+  .wrap {width:100%}
+  article,.timeline li {break-inside:avoid}
+  section {padding:15px 0}
+  h2 {break-after:avoid}
+}

@@ -1,180 +1,36 @@
-<!DOCTYPE html>
-<html lang="ko" data-theme="dark">
+<!doctype html>
+<html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eric Dong | Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        /* --- CSS Variables & Theme --- */
-        :root[data-theme="dark"] {
-            --bg-color: #0b1120;
-            --surface-color: #1e293b;
-            --text-main: #f8fafc;
-            --text-sub: #94a3b8;
-            --accent: #38bdf8;
-            --border: #334155;
-        }
-        :root[data-theme="light"] {
-            --bg-color: #f8fafc;
-            --surface-color: #ffffff;
-            --text-main: #0f172a;
-            --text-sub: #64748b;
-            --accent: #0284c7;
-            --border: #e2e8f0;
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; transition: all 0.3s ease; }
-        body { font-family: 'Inter', sans-serif; background: var(--bg-color); color: var(--text-main); line-height: 1.6; }
-
-        /* --- Layout --- */
-        .container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
-        
-        /* Navigation */
-        nav { position: sticky; top: 0; background: var(--bg-color); border-bottom: 1px solid var(--border); z-index: 100; }
-        .nav-content { display: flex; justify-content: flex-end; align-items: center; height: 60px; gap: 2rem; }
-        .nav-links a { text-decoration: none; color: var(--text-sub); font-weight: 500; font-size: 0.9rem; }
-        .nav-links a:hover { color: var(--accent); }
-        .theme-toggle { cursor: pointer; color: var(--accent); font-size: 1.2rem; }
-
-        /* Profile Section (Welcome) */
-        .welcome-section { display: grid; grid-template-columns: 1fr 1.5fr; gap: 4rem; padding: 5rem 0; border-bottom: 1px solid var(--border); }
-        .profile-card img { width: 100%; border-radius: 12px; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
-        .bio h1 { font-size: 2.5rem; margin-bottom: 1rem; }
-        .interests { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
-        .tag { background: var(--surface-color); padding: 0.4rem 0.8rem; border-radius: 20px; border: 1px solid var(--border); font-size: 0.8rem; color: var(--text-sub); }
-
-        /* Project Filter */
-        .filter-buttons { display: flex; gap: 1rem; margin-bottom: 2rem; }
-        .filter-btn { background: none; border: none; color: var(--text-sub); cursor: pointer; font-weight: 600; padding-bottom: 5px; }
-        .filter-btn.active { color: var(--accent); border-bottom: 2px solid var(--accent); }
-
-        .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; }
-        .project-card { background: var(--surface-color); border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
-        .project-info { padding: 1.5rem; }
-        .project-card.hidden { display: none; }
-
-        /* Modal (Guestbook) */
-        .modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: none; justify-content: center; align-items: center; z-index: 1000; }
-        .modal-content { background: var(--surface-color); padding: 2.5rem; border-radius: 16px; width: 90%; max-width: 500px; position: relative; }
-        .close-btn { position: absolute; top: 1rem; right: 1rem; cursor: pointer; color: var(--text-sub); }
-        input, textarea { width: 100%; padding: 0.8rem; margin: 0.5rem 0; background: var(--bg-color); border: 1px solid var(--border); color: var(--text-main); border-radius: 8px; }
-        .submit-btn { background: var(--accent); color: white; border: none; padding: 0.8rem 1.5rem; border-radius: 8px; cursor: pointer; margin-top: 1rem; width: 100%; }
-
-        @media (max-width: 768px) { .welcome-section { grid-template-columns: 1fr; } }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eric Dong</title>
+  <link rel="icon" href="landscape.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>try { if (localStorage.getItem("theme")==="dark") document.documentElement.dataset.theme="dark" } catch {}</script>
+  <script defer src="content.js"></script>
+  <script defer src="site.js"></script>
 </head>
 <body>
-
-<nav>
-    <div class="container nav-content">
-        <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#experience">Experience</a>
-            <a href="#awards">Honors</a>
-        </div>
-        <div class="theme-toggle" onclick="toggleTheme()">
-            <i class="fas fa-moon" id="theme-icon"></i>
-        </div>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#about" aria-label="Home">
+        <svg viewBox="0 0 52 34" width="48" height="32" aria-hidden="true">
+          <path d="M24 6H9L4 28H19 M7 17H19 M29 6L24 28H30C46 28 50 6 35 6Z" stroke="currentColor" fill="none" stroke-width="4.5" stroke-linejoin="round"/>
+          <circle cx="47" cy="26.8" r="3.1" fill="var(--blue)"/>
+        </svg>
+      </a>
+      <nav aria-label="Main"></nav>
+      <button id="theme" aria-label="Dark mode" aria-pressed="false">
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
     </div>
-</nav>
-
-<div class="container">
-    <section class="welcome-section" id="about">
-        <div class="profile-card">
-            <img src="https://via.placeholder.com/400" alt="Profile Image">
-            <div style="margin-top: 2rem; display: flex; gap: 1rem; font-size: 1.5rem;">
-                <i class="fab fa-github"></i> <i class="fab fa-linkedin"></i> <i class="fas fa-envelope"></i>
-            </div>
-        </div>
-        <div class="bio">
-            <p style="color: var(--accent); font-weight: 600;">WELCOME 👋</p>
-            <h1>Eric Dong</h1>
-            <p class="text-sub">Researcher in Future Technology & AI</p>
-            <p>복잡한 시스템을 분석하고 사용자 경험을 혁신하는 기술을 연구합니다. 지속 가능한 코드를 작성하고 사회적 가치를 창출하는 것이 저의 목표입니다.</p>
-            <div class="interests">
-                <span class="tag">AI Robotics</span><span class="tag">Data Analysis</span><span class="tag">Web Architecture</span>
-            </div>
-            <button class="submit-btn" style="width: auto; margin-top: 2rem;" onclick="openGuestbook()">Guestbook</button>
-        </div>
-    </section>
-
-    <section style="padding: 4rem 0;" id="projects">
-        <h2>Projects</h2>
-        <div class="filter-buttons">
-            <button class="filter-btn active" onclick="filterProjects('all')">All</button>
-            <button class="filter-btn" onclick="filterProjects('ongoing')">Ongoing</button>
-            <button class="filter-btn" onclick="filterProjects('completed')">Completed</button>
-        </div>
-        <div class="projects-grid">
-            <div class="project-card ongoing">
-                <div class="project-info">
-                    <h3>Next-Gen AI Motion</h3>
-                    <p class="text-sub">실시간 동작 추적 알고리즘 개발 프로젝트</p>
-                </div>
-            </div>
-            <div class="project-card completed">
-                <div class="project-info">
-                    <h3>Spatial Data Viz</h3>
-                    <p class="text-sub">도시 공간 데이터 시각화 라이브러리 제작</p>
-                </div>
-            </div>
-        </div>
-    </section>
-</div>
-
-<div class="modal" id="guestbookModal">
-    <div class="modal-content">
-        <span class="close-btn" onclick="closeGuestbook()">&times;</span>
-        <h2>Guestbook</h2>
-        <p class="text-sub">메시지를 남겨주세요.</p>
-        <input type="text" placeholder="Name">
-        <textarea rows="4" placeholder="Message"></textarea>
-        <button class="submit-btn">Post Message</button>
-    </div>
-</div>
-
-<script>
-    // Theme Toggle Logic
-    function toggleTheme() {
-        const root = document.documentElement;
-        const icon = document.getElementById('theme-icon');
-        const currentTheme = root.getAttribute('data-theme');
-        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-        
-        root.setAttribute('data-theme', newTheme);
-        icon.className = newTheme === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
-    }
-
-    // Project Filter Logic
-    function filterProjects(category) {
-        const cards = document.querySelectorAll('.project-card');
-        const buttons = document.querySelectorAll('.filter-btn');
-        
-        buttons.forEach(btn => btn.classList.remove('active'));
-        event.target.classList.add('active');
-
-        cards.forEach(card => {
-            if (category === 'all' || card.classList.contains(category)) {
-                card.classList.remove('hidden');
-            } else {
-                card.classList.add('hidden');
-            }
-        });
-    }
-
-    // Guestbook Modal Logic
-    function openGuestbook() { document.getElementById('guestbookModal').style.display = 'flex'; }
-    function closeGuestbook() { document.getElementById('guestbookModal').style.display = 'none'; }
-    
-    // Close modal when clicking outside
-    window.onclick = function(event) {
-        const modal = document.getElementById('guestbookModal');
-        if (event.target == modal) closeGuestbook();
-    }
-</script>
-
+  </header>
+  <main class="wrap">
+    <noscript>이 페이지를 보려면 JavaScript를 켜 주세요.</noscript>
+    <div id="home"></div>
+    <div id="cv" hidden></div>
+  </main>
+  <footer class="wrap"><span></span><a href="#about" lang="en">Back to top ↑</a></footer>
 </body>
 </html>
