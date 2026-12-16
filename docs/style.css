@@ -41,7 +41,8 @@ nav a[aria-current]::after {content:""; position:absolute; bottom:-1px; width:10
 #theme {color:var(--ink); display:grid; place-items:center; height:40px; width:32px; font-size:17px}
 section {position:relative; scroll-margin-top:68px; padding:32px 0 39px; border-top:1px solid var(--line)}
 #about {display:flex; align-items:center; justify-content:space-between; gap:6%; padding:56px 0 48px; border:0}
-.portrait {width:26%; aspect-ratio:1; border-radius:50%; object-fit:cover; margin-right:1%}
+.portrait {width:26%; aspect-ratio:1; border-radius:50%; overflow:hidden; position:relative; margin-right:1%; flex:none}
+.portrait img {position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transform-origin:56% 50%; transform:scale(var(--zoom,1))}
 .intro {min-width:0; flex:1}
 h1,h2,h3 {margin:0; color:var(--ink); line-height:1.22}
 h1 {font-size:clamp(40px,4vw,50px); font-weight:650; letter-spacing:-.045em}

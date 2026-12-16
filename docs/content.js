@@ -5,7 +5,8 @@ const profile = {
   name: "Eric Dong",
   role: "Researcher in Future Technology & AI",
   affiliation: "",
-  photo: "landscape.svg", // 예: "profile.jpg"
+  photo: "profile.jpg",
+  photoZoom: 1.75, // 1은 기본 크기입니다. 숫자가 클수록 얼굴이 크게 보입니다.
   bio: [
     "복잡한 시스템을 분석하고 사용자 경험을 혁신하는 기술을 연구합니다. 지속 가능한 코드를 작성하고 사회적 가치를 창출하는 것이 저의 목표입니다.",
   ],

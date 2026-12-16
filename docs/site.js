@@ -124,7 +124,14 @@ link(nav,"About","#about");
 const about = element(home,"section");
 about.id = "about";
 intro(element(about,"div","intro"),false);
-image(about,profile.photo,"portrait");
+if (profile.photo) {
+  const frame = element(about,"div","portrait");
+  frame.style.setProperty("--zoom", Math.max(1, Number(profile.photoZoom) || 1));
+  const portrait = element(frame,"img");
+  portrait.alt = profile.name;
+  portrait.onerror = () => frame.remove();
+  portrait.src = profile.photo;
+}
 timeline(home,"News",profile.news,"news");
 publications(home,false);
 projects(home,false);
