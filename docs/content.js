@@ -1,6 +1,6 @@
 // 이 파일에서 따옴표 안의 내용을 수정하고 GitHub의 Commit changes를 누르세요.
 // 항목을 추가하려면 { ... }, 한 묶음을 복사하세요. 빈 목록 []은 화면에서 숨겨집니다.
-// 사진과 PDF는 저장소 첫 화면의 Add file → Upload files로 올린 후 파일명을 쓰세요.
+// 사진과 PDF는 docs 폴더의 Add file → Upload files로 올린 후 파일명을 쓰세요.
 const profile = {
   name: "Eric Dong",
   role: "Researcher in Future Technology & AI",
