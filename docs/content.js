@@ -49,9 +49,21 @@ const profile = {
 
   projects: [
     {
+      title: "Multimodal Generative AI for Urban Commercial Vacancy Estimation and Place Image Assessment",
+      description: "생성형 AI 기반 도심 상권 내 공실 판별 및 ",
+      status: "Ongoing", image: "motion.svg",
+      website: "", code: "",
+    },
+    {
+      title: "Development of an AI-Based Policy Simulation and Evaluation System for Proactive Housing Policy in the Era of Low Fertility and Population Aging",
+      description: "도시 공간 데이터 시각화 라이브러리 제작",
+      status: "Ongoing", image: "spatial.svg",
+      website: "", code: "",
+    },
+    {
       title: "Next-Gen AI Motion",
       description: "실시간 동작 추적 알고리즘 개발 프로젝트",
-      status: "Ongoing", image: "motion.svg",
+      status: "Completed", image: "motion.svg",
       website: "", code: "",
     },
     {
@@ -63,19 +75,7 @@ const profile = {
     {
       title: "Next-Gen AI Motion",
       description: "실시간 동작 추적 알고리즘 개발 프로젝트",
-      status: "Ongoing", image: "motion.svg",
-      website: "", code: "",
-    },
-    {
-      title: "Spatial Data Viz",
-      description: "도시 공간 데이터 시각화 라이브러리 제작",
-      status: "Completed", image: "spatial.svg",
-      website: "", code: "",
-    },
-    {
-      title: "Next-Gen AI Motion",
-      description: "실시간 동작 추적 알고리즘 개발 프로젝트",
-      status: "Ongoing", image: "motion.svg",
+      status: "Completed", image: "motion.svg",
       website: "", code: "",
     },
     {
