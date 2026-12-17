@@ -26,8 +26,8 @@ const profile = {
   cv: "",         // 예: "cv.pdf". 비워두면 아래 정보로 웹 이력서가 만들어집니다.
 
   news: [
-    { date: "Oct 2026", text: 'Delivered a presentation on "Replicating Real Estate Consumer Sentiment via Generative Social Simulation" at the 2026 Korea Planning Association(KPA)', url: "#projects" },
-    { date: "Mar 2026", text: "Started my Master's degree in Dept. of Civil, Urban, Earth, and Environmental engineering at the Ulsan National Institute of Science and Technology, joining the UPA Lab(Advisor: Jeongseob Kim)"},
+    { date: "Oct 2026", text: 'Delivered a presentation on "Replicating Real Estate Consumer Sentiment via Generative Social Simulation" at the 2026 Fall Korea Planning Association(KPA)', url: "#projects" },
+    { date: "Mar 2026", text: "Started my Master's degree in Dept. of Civil, Urban, Earth, and Environmental engineering at the Ulsan National Institute of Science and Technology, joining the UPA Lab(Advisor: Prof. Jeongseob Kim)"},
   ],
 
   // 논문을 등록하려면 아래 예시의 각 줄 앞에서 // 를 지우고 내용을 바꾸세요.
