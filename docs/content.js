@@ -50,19 +50,19 @@ const profile = {
   projects: [
     {
       title: "Multimodal Generative AI for Urban Commercial Vacancy Estimation and Place Image Assessment",
-      description: "생성형 AI 기반 도심 상권 내 공실 판별 및 ",
+      description: "Work with National Research Foundation of Korea(NRF)",
       status: "Ongoing", image: "motion.svg",
       website: "", code: "",
     },
     {
       title: "Development of an AI-Based Policy Simulation and Evaluation System for Proactive Housing Policy",
-      description: "LLM-Based social simulation for ex-ante housing policy evaluation",
+      description: "Work with Ministry of Education",
       status: "Ongoing", image: "spatial.svg",
       website: "", code: "",
     },
     {
-      title: "Next-Gen AI Motion",
-      description: "실시간 동작 추적 알고리즘 개발 프로젝트",
+      title: "Development of an Integrated AI-Driven Simulation Framework for Regional Disaster Risk Assessment and Adaptive Disaster Safety Management",
+      description: "Korea Agency for Infrastructure Technology Advancement(KAIA)",
       status: "Completed", image: "motion.svg",
       website: "", code: "",
     },
@@ -146,7 +146,7 @@ const profile = {
   ],
   honors: [
     // { date: "2026", text: "Award, Organization" },
-    {date: "Mar. 2021 - Feb. 2026", text: "Full tuition Academic Scholarship, Seoul National University of Science and Technology"},
-    {date: "Mar. 2026 - in progress", text: "Government Scholarship, Ulsan National Institute of Science and Technology"},
+    {date: "2021 - 2026", text: "Full tuition Academic Scholarship, Seoul National University of Science and Technology"},
+    {date: "2026 - in progress", text: "Government Scholarship, Ulsan National Institute of Science and Technology"},
   ],
 };
