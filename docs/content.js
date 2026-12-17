@@ -92,13 +92,13 @@ const profile = {
     {
       logo: "logos/unist.png",
       text: "Ulsan National Institute of Science and Technology",
-      degree: "Master’s degree, Civil, Urban, Earth, and Environmental Engineering",
+      degree: "Master’s degree, Dept. of Civil, Urban, Earth, and Environmental Engineering",
       date: "Mar 2026 – Feb 2028",
     },
     {
       logo: "logos/seoultech.png",
       text: "Seoul National University of Science and Technology",
-      degree: "Bachelor’s degree, Dept. of Artificial Intelligence",
+      degree: "Bachelor’s degree, Dept. of Applied Artificial Intelligence",
       date: "Mar 2021 – Feb 2026",
     },
     {
