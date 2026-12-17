@@ -56,7 +56,7 @@ const profile = {
     },
     {
       title: "Development of an AI-Based Policy Simulation and Evaluation System for Proactive Housing Policy in the Era of Low Fertility and Population Aging",
-      description: "도시 공간 데이터 시각화 라이브러리 제작",
+      description: "LLM-Based social simulation for ex-ante housing policy evaluation",
       status: "Ongoing", image: "spatial.svg",
       website: "", code: "",
     },
