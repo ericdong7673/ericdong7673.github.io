@@ -52,14 +52,14 @@ const profile = {
       title: "Multimodal Generative AI for Urban Commercial Vacancy Estimation and Place Image Assessment",
       description: "Work with National Research Foundation of Korea(NRF), UNIST",
       date: "Mar 2026 – now",
-      status: "Ongoing", image: "motion.svg",
+      status: "Ongoing", image: "retail-vacancy.png",
       website: "", code: "",
     },
     {
       title: "Development of an AI-Based Policy Simulation and Evaluation System for Proactive Housing Policy",
       description: "Work with Ministry of Education, UNIST",
       date: "Jun 2026 – now",
-      status: "Ongoing", image: "spatial.svg",
+      status: "Ongoing", image: "housing-policy.png",
       website: "", code: "",
     },
     {
@@ -81,7 +81,7 @@ const profile = {
       description: "Shinmyeong: Neurofeedback Media Art Using Audience EEG Data",
       description: "Work with Arts Council Korea & EASTHug, SNUST",
       date: "Jun 2021 – Dec 2021",
-      status: "Completed", image: "motion.svg",
+      status: "Completed", image: "exhibition-experience.png",
       website: "", code: "",
     },
     {
