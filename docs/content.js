@@ -52,7 +52,7 @@ const profile = {
       title: "Multimodal Generative AI for Urban Commercial Vacancy Estimation and Place Image Assessment",
       description: "Work with National Research Foundation of Korea(NRF), UNIST",
       date: "Mar 2026 – now",
-      status: "Ongoing", image: "motion.svg",
+      status: "Ongoing", image: "retail-vacancy.png",
       website: "", code: "",
     },
     {

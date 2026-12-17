@@ -65,6 +65,7 @@ p,ul {margin:0}
 .filter button[aria-pressed=true] {color:var(--blue); border-color:var(--blue); font-weight:600}
 .grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px}
 .cover {width:100%; display:block; aspect-ratio:2.35; object-fit:cover; border-radius:9px; margin-bottom:16px}
+.cover[src="retail-vacancy.png"],
 .cover[src="Multi-Agent-Simulation.svg"] {object-fit:contain; background:#fff}
 .cover[src="exhibition-experience.png"] {object-fit:contain; background:#030e1a}
 .project p {margin-top:6px; color:var(--soft); font-size:15px}
