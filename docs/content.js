@@ -8,14 +8,14 @@ const profile = {
   photo: "profile.png",
   photoZoom: 1.75, // 1은 기본 크기입니다. 숫자가 클수록 얼굴이 크게 보입니다.
   bio: [
-    "복잡한 시스템을 분석하고 사용자 경험을 혁신하는 기술을 연구합니다. 지속 가능한 코드를 작성하고 사회적 가치를 창출하는 것이 저의 목표입니다.",
+    " I am currently a M.S. student in Urban Planning and Analytics Lab (UPA Lab) at UNIST, advised by Prof. Jeongseob Kim. My research focuses on understanding the complex dynamics between built environment and socioeconomic activities in urban phenomena through AI. I am particularly interested in Generative Agent-Baesd Modeling methodologies for social simulation. Ultimately, I aim to contribute to establishing a Planning Support System.If you have any questions or would like to discuss ideas, feel free to reach out via email! (ericdong7673@gmail.com)",
   ],
-  interests: ["AI Robotics", "Data Analysis", "Web Architecture"],
+  interests: ["Urban Intelligence", "Social Simulation", "Planning Support System"]
 
-  email: "",
+  email: "donggyuyeo@unist.ac.kr",
   scholar: "",    // Google Scholar 프로필 전체 주소
   github: "https://github.com/ericdong7673",
-  linkedin: "",
+  linkedin: "www.linkedin.com/in/donggyu-yeo",
   cv: "",         // 예: "cv.pdf". 비워두면 아래 정보로 웹 이력서가 만들어집니다.
 
   news: [
