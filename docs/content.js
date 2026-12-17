@@ -92,7 +92,7 @@ const profile = {
     {
       logo: "logos/unist.png",
       text: "Ulsan National Institute of Science and Technology",
-      degree: "Master’s degree, Urban Infrastructure Engineering",
+      degree: "Master’s degree, Civil, Urban, Earth, and Environmental Engineering",
       date: "Mar 2026 – Feb 2028",
     },
     {
