@@ -130,6 +130,16 @@ function publications(parent,isCV) {
     }
   }
 }
+function projectDescription(card, line) {
+  const paragraph = element(card,"p");
+  let start = 0;
+  for (const match of line.matchAll(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g)) {
+    paragraph.append(line.slice(start,match.index));
+    link(paragraph,match[1],match[2]);
+    start = match.index + match[0].length;
+  }
+  paragraph.append(line.slice(start));
+}
 function projects(parent,isCV) {
   if (!profile.projects.length) return;
   const area = section(parent,"Projects",isCV ? "" : "projects");
@@ -145,7 +155,7 @@ function projects(parent,isCV) {
     else title.textContent = p.title;
     const lines = Array.isArray(p.description) ? p.description : [p.description];
     for (const line of lines) {
-      if (line?.trim()) element(card,"p","",line);
+      if (line?.trim()) projectDescription(card,line);
     }
     if (p.date) element(card,"p","date",p.date);
     if (p.code) link(card,"Code ↗",p.code);

@@ -48,6 +48,7 @@ const profile = {
   ],
 
   // 프로젝트마다 description은 한 번만 쓰고, 대괄호 안에 설명을 한 줄씩 추가하세요.
+  // 설명 중 링크를 걸 부분은 [표시할 문구](https://example.com) 형식으로 쓰세요.
   projects: [
     {
       title: "Multimodal Generative AI for Urban Commercial Vacancy Estimation and Place Image Assessment",
@@ -85,15 +86,15 @@ const profile = {
         "- Bachelor's thesis, SNUST",
       ],
       date: "Sep 2024 – Jun 2025",
-      status: "Completed", image: "spatial.svg",
+      status: "Completed", image: "job-switching.png",
       website: "", code: "",
     },
     {
       title: "Exhibition Experience Design using Audience Multidimensional Data",
       description: [
-        "- Shinmyeong: Neurofeedback Media Art Using Audience EEG Data",
+        "[- Shinmyeong: Neurofeedback Media Art Using Audience EEG Data](https://blog.naver.com/arko_korea/223750833914)",
         "- Work with Arts Council Korea & EASTHug",
-        "Research Assistant(EEG Data Scientist), SNUST Human-centered Artificial Intelligence (HAI) Lab",
+        "Research Assistant(EEG Data Scientist), SNUST [Human-centered Artificial Intelligence (HAI) Lab](https://hai.seoultech.ac.kr/research/project/166.html)",
       ],
       date: "Jun 2021 – Dec 2021",
       status: "Completed", image: "exhibition-experience.png",
@@ -103,7 +104,7 @@ const profile = {
       title: "VR, EP, EEG, MRI Data Aggregation for Digital Dementia Biomarker",
       description: [
         "- Work with National Research Foundation of Korea(NRF) & Hanyang University Hospital",
-        "- Research Assistant, SNUST Human-centered Artificial Intelligence (HAI) Lab",
+        "- Research Assistant, SNUST [Human-centered Artificial Intelligence (HAI) Lab](https://hai.seoultech.ac.kr/research/project/168.html)",
       ],
       date: "Jun 2021 – Feb 2022",
       status: "Completed", image: "dementia-biomarker.png",
