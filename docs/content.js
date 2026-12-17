@@ -54,16 +54,6 @@ const profile = {
   // 설명 중 링크를 걸 부분은 [표시할 문구](https://example.com) 형식으로 쓰세요.
   projects: [
     {
-      title: "Multimodal Generative AI for Urban Commercial Vacancy Estimation and Place Image Assessment",
-      description: [
-        "- Work with National Research Foundation of Korea(NRF)",
-        "- Lead Researcher, Urban Planning and Analytics(UPA) Lab",
-      ],
-      date: "Mar 2026 – now",
-      status: "Ongoing", image: "retail-vacancy.png",
-      website: "", code: "",
-    },
-    {
       title: "Development of an AI-Based Policy Simulation and Evaluation System for Proactive Housing Policy",
       description: [
         "- Work with Ministry of Education, UNIST UPA Lab",
@@ -71,6 +61,16 @@ const profile = {
       ],
       date: "Jun 2026 – now",
       status: "Ongoing", image: "housing-policy.png",
+      website: "", code: "",
+    },
+    {
+      title: "Multimodal Generative AI for Urban Commercial Vacancy Estimation and Place Image Assessment",
+      description: [
+        "- Work with National Research Foundation of Korea(NRF)",
+        "- Research Assistant, Urban Planning and Analytics(UPA) Lab",
+      ],
+      date: "Mar 2026 – now",
+      status: "Ongoing", image: "retail-vacancy.png",
       website: "", code: "",
     },
     {
