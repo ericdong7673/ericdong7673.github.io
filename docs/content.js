@@ -3,14 +3,14 @@
 // 사진과 PDF는 docs 폴더의 Add file → Upload files로 올린 후 파일명을 쓰세요.
 const profile = {
   name: "Donggyu Yeo",
-  role: "M.S. student in Urban Planning and Analytics Lab(advisor : Prof. Jeongseob Kim)",
+  role: "",
   affiliation: "Ulsan National Institute of Science and Technology",
   photo: "profile.png",
   photoZoom: 1.75, // 1은 기본 크기입니다. 숫자가 클수록 얼굴이 크게 보입니다.
   bio: [
-    "I am currently a M.S. student in Urban Planning and Analytics Lab (UPA Lab) at UNIST, advised by Prof. Jeongseob Kim.",
-    "My research focuses on understanding the complex dynamics between built environment and socioeconomic activities in urban phenomena through AI. I am particularly interested in Generative Agent-Baesd Modeling methodologies for social simulation.",
-    "Ultimately, I aim to contribute to establishing a Planning Support System. If you have any questions or would like to discuss ideas, feel free to reach out via email! (ericdong7673@gmail.com)",
+    " I am currently a M.S. student in Urban Planning and Analytics Lab (UPA Lab) at UNIST, advised by Prof. Jeongseob Kim.",
+    " My research focuses on understanding the complex dynamics between built environment and socioeconomic activities in urban phenomena through AI. I am particularly interested in Generative Agent-Baesd Modeling methodologies for social simulation.",
+    " Ultimately, I aim to contribute to establishing a Planning Support System. If you have any questions or would like to discuss ideas, feel free to reach out via email! (ericdong7673@gmail.com)",
   ],
   interests: ["Urban AI", "Social Simulation", "Planning Support System"],
 
