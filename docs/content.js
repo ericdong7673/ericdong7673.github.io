@@ -2,8 +2,8 @@
 // 항목을 추가하려면 { ... }, 한 묶음을 복사하세요. 홈에서는 논문 목록이 비어 있어도 Publications 제목이 표시됩니다.
 // 사진과 PDF는 docs 폴더의 Add file → Upload files로 올린 후 파일명을 쓰세요.
 const profile = {
-  name: "Eric Dong",
-  role: "Researcher in Future Technology & AI",
+  name: "Donggyu Yeo",
+  role: "",
   affiliation: "",
   photo: "profile.png",
   photoZoom: 1.75, // 1은 기본 크기입니다. 숫자가 클수록 얼굴이 크게 보입니다.
