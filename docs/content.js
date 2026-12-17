@@ -88,7 +88,7 @@ const profile = {
       title: "VR, EP, EEG, MRI Data Aggregation for Digital Dementia Biomarker",
       description: "Work with National Research Foundation of Korea(NRF) & Hanyang University Hospital, SNUST",
       date: "Jun 2021 – Feb 2022",
-      status: "Completed", image: "spatial.svg",
+      status: "Completed", image: "dementia-biomarker.png",
       website: "", code: "",
     },
   ],
