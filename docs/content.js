@@ -56,8 +56,8 @@ const profile = {
     {
       title: "Development of an AI-Based Policy Simulation and Evaluation System for Proactive Housing Policy",
       description: [
-        "- Work with Ministry of Education, UNIST UPA Lab",
-        "- Lead Researcher, Urban Planning and Analytics(UPA) Lab",
+        "- Work with National Research Foundation of Korea(NRF)",
+        "- Research Assistant, Urban Planning and Analytics(UPA) Lab",
       ],
       date: "Jun 2026 – now",
       status: "Ongoing", image: "housing-policy.png",
