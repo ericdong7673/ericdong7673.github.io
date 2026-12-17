@@ -63,7 +63,7 @@ const profile = {
     {
       title: "Development of an Integrated AI-Driven Simulation Framework for Regional Disaster Risk Assessment and Adaptive Disaster Safety Management",
       description: "Korea Agency for Infrastructure Technology Advancement(KAIA)",
-      status: "Completed", image: "motion.svg",
+      status: "Ongoing", image: "motion.svg",
       website: "", code: "",
     },
     {
