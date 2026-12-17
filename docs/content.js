@@ -18,6 +18,7 @@ const profile = {
   scholar: "",    // Google Scholar 프로필 전체 주소
   github: "https://github.com/ericdong7673",
   linkedin: "https://www.linkedin.com/in/donggyu-yeo",
+  youtube: "https://www.youtube.com/@donggyuyeo7041",
   cv: "",         // 예: "cv.pdf". 비워두면 아래 정보로 웹 이력서가 만들어집니다.
 
   news: [
