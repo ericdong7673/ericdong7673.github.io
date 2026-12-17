@@ -103,7 +103,7 @@ const profile = {
       organization: "Ulsan National Institute of Science and Technology · Internship",
       date: "Jan 2026 – Feb 2026 · 2 mos",
       location: "Ulsan, South Korea · On-site",
-      details: ["Urban Planning", "Supervisor: Prof. Jeongseob Kim"],
+      details: ["Dept. of Civil, Urban, Earth, and Environmental Engineering", "Supervisor: Prof. Jeongseob Kim"],
     },
     {
       logo: "logos/korea.png",
