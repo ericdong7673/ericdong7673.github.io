@@ -150,11 +150,11 @@ if (profile.photo) {
   portrait.src = profile.photo;
 }
 timeline(home,"Education",profile.education,"education",true);
-timeline(home,"Experience",profile.experience,"experience",true);
-timeline(home,"Honors",profile.honors,"honors",true);
 timeline(home,"News",profile.news,"news");
 publications(home,false);
 projects(home,false);
+timeline(home,"Experience",profile.experience,"experience",true);
+timeline(home,"Honors",profile.honors,"honors",true);
 link(nav,"CV",cvURL);
 const toolbar = element(cv,"div","toolbar");
 link(toolbar,"← Home","#about");
