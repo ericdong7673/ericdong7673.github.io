@@ -81,7 +81,7 @@ const profile = {
       description: "Shinmyeong: Neurofeedback Media Art Using Audience EEG Data",
       description: "Work with Arts Council Korea & EASTHug, SNUST",
       date: "May 2021 – Oct 2021",
-      status: "Completed", image: "motion.svg",
+      status: "Completed", image: "exhibition-experience.png",
       website: "", code: "",
     },
     {

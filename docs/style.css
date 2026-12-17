@@ -66,6 +66,7 @@ p,ul {margin:0}
 .grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px}
 .cover {width:100%; display:block; aspect-ratio:2.35; object-fit:cover; border-radius:9px; margin-bottom:16px}
 .cover[src="Multi-Agent-Simulation.svg"] {object-fit:contain; background:#fff}
+.cover[src="exhibition-experience.png"] {object-fit:contain; background:#030e1a}
 .project p {margin-top:6px; color:var(--soft); font-size:15px}
 .paper {display:flex; gap:25px; margin-top:24px; align-items:start}
 .teaser {width:24%; border-radius:6px}
