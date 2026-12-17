@@ -94,8 +94,41 @@ const profile = {
     { date: "2021 – 2026", text: "Bachelor, Department of. Applied Artificial Intelligence, Seoul National University of Science and Technology" },
     { date: "2017 – 2021", text: "Chungbuk Science High School" },
   ],
+  // 경력을 추가하려면 아래 { ... }, 한 묶음을 복사하세요.
+  // logo에는 docs 폴더 기준 경로를 적으세요. 로고가 없으면 ""로 두세요.
   experience: [
-    // { date: "2026 – Present", text: "Position, Organization" },
+    {
+      logo: "logos/unist.png",
+      text: "Research Internship @ Urban Planning & Analytics Lab",
+      organization: "Ulsan National Institute of Science and Technology · Internship",
+      date: "Jan 2026 – Feb 2026 · 2 mos",
+      location: "Ulsan, South Korea · On-site",
+      details: ["Urban Planning", "Supervisor: Prof. Jeongseob Kim"],
+    },
+    {
+      logo: "logos/korea.png",
+      text: "Research Internship @ Data Analytics and Healthcare Systems Lab",
+      organization: "Korea University · Internship",
+      date: "Jun 2025 – Aug 2025 · 3 mos",
+      location: "Seoul, South Korea · On-site",
+      details: ["Dept. of Industrial and Management Engineering", "Supervisor: Prof. Hyokyung Lee"],
+    },
+    {
+      logo: "logos/seoultech.png",
+      text: "Research Internship @ Data-Driven User Analysis Lab",
+      organization: "Seoul National University of Science and Technology · Internship",
+      date: "Jul 2024 – Jun 2025 · 1 yr",
+      location: "Seoul, South Korea · On-site",
+      details: ["Dept. of Industrial and Information Systems Engineering", "Supervisor: Prof. Younghoon Lee"],
+    },
+    {
+      logo: "logos/seoultech.png",
+      text: "Research Internship @ Human-centered AI Lab",
+      organization: "Seoul National University of Science and Technology · Internship",
+      date: "Mar 2021 – Feb 2022 · 1 yr",
+      location: "Seoul, South Korea · On-site",
+      details: ["Dept. of Artificial Intelligence", "Supervisor: Prof. Kyoungwon Seo"],
+    },
   ],
   honors: [
     // { date: "2026", text: "Award, Organization" },

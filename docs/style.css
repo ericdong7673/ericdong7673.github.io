@@ -70,6 +70,20 @@ p,ul {margin:0}
 .teaser {width:24%; border-radius:6px}
 .info {min-width:0}
 .info p {margin-top:5px}
+.job {display:flex; align-items:flex-start; gap:14px; font-size:15px; line-height:1.5}
+.job + .job {border-top:1px solid var(--line); margin-top:19px; padding-top:17px}
+.job-logo {flex:none; width:48px; aspect-ratio:1; border-radius:5px; overflow:hidden}
+.job-logo:empty {display:none}
+.job-logo img {display:block; width:100%; height:100%; object-fit:contain}
+/* Show the shield above the motto and the circular emblem left of the color key. */
+.job-logo img[src="logos/korea.png"] {width:117%; margin-left:-8.5%; object-fit:cover; object-position:center top}
+.job-logo img[src="logos/seoultech.png"] {object-fit:cover; object-position:left center; border-radius:50%}
+.job h3 {font-size:17px; line-height:1.4; font-weight:650; letter-spacing:normal}
+.job .info p {margin:0}
+.job-meta {color:var(--soft)}
+.job-details {padding:0; list-style:none; margin-top:8px}
+.job-details li {padding-left:.8em; position:relative}
+.job-details li::before {content:"-"; position:absolute; left:0}
 .venue {color:var(--soft); font-style:italic}
 .resources {gap:16px; font-size:15px; font-weight:500}
 summary {cursor:pointer; color:var(--blue); font-size:15px}
@@ -96,6 +110,9 @@ footer.wrap {color:var(--soft); border-top:1px solid var(--line); margin-top:16p
   #news .timeline li {grid-template-columns:89px 1fr}
 }
 @media(max-width:600px) {
+  .job {gap:10px; font-size:14px}
+  .job-logo {width:40px}
+  .job h3 {font-size:16px}
   .wrap {width:89%}
   #about {flex-direction:column-reverse; align-items:stretch; gap:16px}
   .portrait {width:148px; align-self:center; margin:0}

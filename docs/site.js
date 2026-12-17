@@ -87,6 +87,25 @@ function timeline(parent,title,entries,id,showEmpty=false) {
     else element(row,"span","",entry.text);
   }
 }
+function experience(parent,isCV) {
+  if (isCV && !profile.experience.length) return;
+  const group = section(parent,"Experience",isCV ? "" : "experience");
+  for (const job of profile.experience) {
+    const row = element(group,"article","job");
+    if (job.logo && !isCV) image(element(row,"div","job-logo"),job.logo);
+    const info = element(row,"div","info");
+    const title = element(info,"h3");
+    if (job.url) link(title,job.text,job.url);
+    else title.textContent = job.text;
+    if (job.organization) element(info,"p","",job.organization);
+    if (job.date) element(info,"p","job-meta",job.date);
+    if (job.location) element(info,"p","job-meta",job.location);
+    if (job.details?.length) {
+      const list = element(info,"ul","job-details");
+      for (const detail of job.details) element(list,"li","",detail);
+    }
+  }
+}
 function publications(parent,isCV) {
   if (isCV && !profile.publications.length) return;
   const group = section(parent,"Publications",isCV ? "" : "publications");
@@ -153,7 +172,7 @@ timeline(home,"Education",profile.education,"education",true);
 timeline(home,"News",profile.news,"news");
 publications(home,false);
 projects(home,false);
-timeline(home,"Experience",profile.experience,"experience",true);
+experience(home,false);
 timeline(home,"Honors",profile.honors,"honors",true);
 link(nav,"CV",cvURL);
 const toolbar = element(cv,"div","toolbar");
@@ -161,7 +180,7 @@ link(toolbar,"← Home","#about");
 element(toolbar,"button","","Print / Save PDF").onclick = () => window.print();
 intro(cv,true);
 timeline(cv,"Education",profile.education);
-timeline(cv,"Experience",profile.experience);
+experience(cv,true);
 publications(cv,true);
 projects(cv,true);
 timeline(cv,"Honors",profile.honors);
