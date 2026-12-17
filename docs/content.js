@@ -86,9 +86,13 @@ const profile = {
     },
   ],
 
-  // 이력서에 표시할 항목입니다. 아래 예시도 앞의 // 를 지우면 표시됩니다.
+  // 홈페이지에 표시할 학력, 경력, 수상 내역입니다. 비어 있어도 제목은 표시됩니다.
+  // 각 예시 앞의 // 를 지우고 날짜와 내용을 입력하세요. CV 파일과는 별개입니다.
   education: [
     // { date: "2024 – 2026", text: "Degree, Department, University" },
+    { date: "2026 – now", text: "M.S. student, Dept of. Civil, Urban, Earth, and Environmental Engineering, UNIST" },
+    { date: "2021 – 2026", text: "Bachelor, Department of. Applied Artificial Intelligence, Seoul National University of Science and Technology" },
+    { date: "2017 – 2021", text: "Chungbuk Science High School" },
   ],
   experience: [
     // { date: "2026 – Present", text: "Position, Organization" },

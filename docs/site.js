@@ -75,9 +75,11 @@ function intro(container, isCV) {
   if (!isCV) link(links,"Curriculum Vitae",cvURL,"cv");
   if (!isCV && profile.youtube) link(links,"YouTube",profile.youtube,"youtube");
 }
-function timeline(parent,title,entries,id) {
+function timeline(parent,title,entries,id,showEmpty=false) {
+  if (!entries.length && !showEmpty) return;
+  const group = section(parent,title,id);
   if (!entries.length) return;
-  const list = element(section(parent,title,id),"ul","timeline");
+  const list = element(group,"ul","timeline");
   for (const entry of entries) {
     const row = element(list,"li");
     element(row,"span","date",entry.date);
@@ -147,6 +149,9 @@ if (profile.photo) {
   portrait.onerror = () => frame.remove();
   portrait.src = profile.photo;
 }
+timeline(home,"Education",profile.education,"education",true);
+timeline(home,"Experience",profile.experience,"experience",true);
+timeline(home,"Honors",profile.honors,"honors",true);
 timeline(home,"News",profile.news,"news");
 publications(home,false);
 projects(home,false);
