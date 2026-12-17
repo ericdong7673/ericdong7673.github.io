@@ -8,13 +8,13 @@ const profile = {
   photo: "profile.png",
   photoZoom: 1.75, // 1은 기본 크기입니다. 숫자가 클수록 얼굴이 크게 보입니다.
   lab: {
-    name: "Urban Planning and Analytics Lab (UPA Lab)",
+    name: "Urban Planning and Analytics Lab(UPA Lab)",
     url: "https://sites.google.com/view/urbanplanninganalyticslab",
   },
   bio: [
-    " I am currently a M.S. student in Urban Planning and Analytics Lab (UPA Lab) at UNIST, advised by Prof. Jeongseob Kim.",
-    " My research focuses on understanding the complex dynamics between built environment and socioeconomic activities in urban phenomena through AI. I am particularly interested in Generative Agent-Baesd Modeling methodologies for social simulation.",
-    " Ultimately, I aim to contribute to establishing a Planning Support System. If you have any questions or would like to discuss ideas, feel free to reach out via email! (ericdong7673@gmail.com)",
+    "  I am currently a M.S. student in Urban Planning and Analytics Lab(UPA Lab) at UNIST, advised by Prof. Jeongseob Kim.",
+    "  My research focuses on understanding the complex dynamics between built environment and socioeconomic activities in urban phenomena through AI. I am particularly interested in Generative Agent-Baesd Modeling methodologies for social simulation.",
+    "  Ultimately, I aim to contribute to establishing a Planning Support System. If you have any questions or would like to discuss ideas, feel free to reach out via email! (ericdong7673@gmail.com)",
   ],
   interests: ["AI for Urban Planning", "Social Simulation", "Planning Support System"],
 
@@ -32,6 +32,7 @@ const profile = {
     { date: "Jan 2026", text: "개인 홈페이지를 새롭게 단장했습니다.", url: "" },
     { date: "Jun 2025", text: "포트폴리오에 프로젝트 두 개를 추가했습니다.", url: "#projects" },
     { date: "Jul 2024", text: "개인 홈페이지를 새롭게 단장했습니다.", url: "" },
+    { date: "Oct 2021", text: "포트폴리오에 프로젝트 두 개를 추가했습니다.", url: "#projects" },
     { date: "Apr 2021", text: "포트폴리오에 프로젝트 두 개를 추가했습니다.", url: "#projects" },
   ],
 
@@ -47,6 +48,30 @@ const profile = {
   ],
 
   projects: [
+    {
+      title: "Next-Gen AI Motion",
+      description: "실시간 동작 추적 알고리즘 개발 프로젝트",
+      status: "Ongoing", image: "motion.svg",
+      website: "", code: "",
+    },
+    {
+      title: "Spatial Data Viz",
+      description: "도시 공간 데이터 시각화 라이브러리 제작",
+      status: "Completed", image: "spatial.svg",
+      website: "", code: "",
+    },
+    {
+      title: "Next-Gen AI Motion",
+      description: "실시간 동작 추적 알고리즘 개발 프로젝트",
+      status: "Ongoing", image: "motion.svg",
+      website: "", code: "",
+    },
+    {
+      title: "Spatial Data Viz",
+      description: "도시 공간 데이터 시각화 라이브러리 제작",
+      status: "Completed", image: "spatial.svg",
+      website: "", code: "",
+    },
     {
       title: "Next-Gen AI Motion",
       description: "실시간 동작 추적 알고리즘 개발 프로젝트",
