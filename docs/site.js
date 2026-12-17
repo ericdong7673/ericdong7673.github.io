@@ -6,7 +6,7 @@ const iconPaths = {
   cv: '<path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6"/>',
   email: '<rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/>',
   scholar: '<path d="M2 9 12 3l10 6-10 5zM6 12v5q6 5 12 0v-5M22 9v8"/>',
-  youtube: '<rect x="0" y="3.6" width="24" height="16.8" rx="4.6" fill="#ff0033" stroke="none"/><path fill="#fff" stroke="none" d="M9.6 8.4 16 12l-6.4 3.6Z"/>',
+  youtube: '<path fill="currentColor" fill-rule="evenodd" stroke="none" d="M4.6 3.6h14.8a4.6 4.6 0 0 1 4.6 4.6v7.6a4.6 4.6 0 0 1-4.6 4.6H4.6A4.6 4.6 0 0 1 0 15.8V8.2a4.6 4.6 0 0 1 4.6-4.6ZM9.6 8.4 16 12l-6.4 3.6Z"/>',
   linkedin: '<rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 11v6m0-10v.2m4 10V11m0 3a3 3 0 0 1 6 0v3"/>',
 };
 function element(parent, type, className="", text="") {
