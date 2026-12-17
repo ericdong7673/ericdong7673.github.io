@@ -56,8 +56,8 @@ const profile = {
     {
       title: "Multimodal Generative AI for Urban Commercial Vacancy Estimation and Place Image Assessment",
       description: [
-        "Work with National Research Foundation of Korea(NRF)",
-        "Lead Researcher, Urban Planning and Analytics(UPA) Lab",
+        "- Work with National Research Foundation of Korea(NRF)",
+        "- Lead Researcher, Urban Planning and Analytics(UPA) Lab",
       ],
       date: "Mar 2026 – now",
       status: "Ongoing", image: "retail-vacancy.png",
