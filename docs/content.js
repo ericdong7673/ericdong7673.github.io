@@ -47,51 +47,64 @@ const profile = {
     // },
   ],
 
+  // 프로젝트마다 description은 한 번만 쓰고, 대괄호 안에 설명을 한 줄씩 추가하세요.
   projects: [
     {
       title: "Multimodal Generative AI for Urban Commercial Vacancy Estimation and Place Image Assessment",
-      description: "Work with National Research Foundation of Korea(NRF)",
-      description: "Lead Researcher, Urban Planning and Analytics(UPA) Lab",
+      description: [
+        "Work with National Research Foundation of Korea(NRF)",
+        "Lead Researcher, Urban Planning and Analytics(UPA) Lab",
+      ],
       date: "Mar 2026 – now",
       status: "Ongoing", image: "retail-vacancy.png",
       website: "", code: "",
     },
     {
       title: "Development of an AI-Based Policy Simulation and Evaluation System for Proactive Housing Policy",
-      description: "Work with Ministry of Education, UNIST UPA Lab",
-      description: "Lead Researcher, Urban Planning and Analytics(UPA) Lab",
+      description: [
+        "Work with Ministry of Education, UNIST UPA Lab",
+        "Lead Researcher, Urban Planning and Analytics(UPA) Lab",
+      ],
       date: "Jun 2026 – now",
       status: "Ongoing", image: "housing-policy.png",
       website: "", code: "",
     },
     {
       title: "AI-Driven Simulation Framework for Regional Disaster Risk Assessment and Adaptive Disaster Safety Management",
-      description: "Work with Korea Agency for Infrastructure Technology Advancement(KAIA)",
-      description: "Research Assistant, Urban Planning and Analytics(UPA) Lab",
+      description: [
+        "Work with Korea Agency for Infrastructure Technology Advancement(KAIA)",
+        "Research Assistant, Urban Planning and Analytics(UPA) Lab",
+      ],
       date: "Jun 2026 – now",
       status: "Ongoing", image: "motion.svg",
       website: "", code: "",
     },
     {
       title: "Exploring Optimal Job Switching Strategies via Control Randomization Actor-Critic",
-      description: "Bachelor's thesis, SNUST",
+      description: [
+        "Bachelor's thesis, SNUST",
+      ],
       date: "Sep 2024 – Jun 2025",
       status: "Completed", image: "spatial.svg",
       website: "", code: "",
     },
     {
       title: "Exhibition Experience Design using Audience Multidimensional Data",
-      description: "Shinmyeong: Neurofeedback Media Art Using Audience EEG Data",
-      description: "Work with Arts Council Korea & EASTHug",
-      description: "Research Assistant, SNUST Human-centered Artificial Intelligence (HAI) Lab",
+      description: [
+        "Shinmyeong: Neurofeedback Media Art Using Audience EEG Data",
+        "Work with Arts Council Korea & EASTHug",
+        "Research Assistant, SNUST Human-centered Artificial Intelligence (HAI) Lab",
+      ],
       date: "Jun 2021 – Dec 2021",
       status: "Completed", image: "exhibition-experience.png",
       website: "", code: "",
     },
     {
       title: "VR, EP, EEG, MRI Data Aggregation for Digital Dementia Biomarker",
-      description: "Work with National Research Foundation of Korea(NRF) & Hanyang University Hospital",
-      description: "Research Assistant, SNUST Human-centered Artificial Intelligence (HAI) Lab",
+      description: [
+        "Work with National Research Foundation of Korea(NRF) & Hanyang University Hospital",
+        "Research Assistant, SNUST Human-centered Artificial Intelligence (HAI) Lab",
+      ],
       date: "Jun 2021 – Feb 2022",
       status: "Completed", image: "dementia-biomarker.png",
       website: "", code: "",

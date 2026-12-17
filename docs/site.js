@@ -143,7 +143,10 @@ function projects(parent,isCV) {
     const title = element(card,"h3");
     if (p.website) link(title,p.title+" ↗",p.website);
     else title.textContent = p.title;
-    element(card,"p","",p.description);
+    const lines = Array.isArray(p.description) ? p.description : [p.description];
+    for (const line of lines) {
+      if (line?.trim()) element(card,"p","",line);
+    }
     if (p.date) element(card,"p","date",p.date);
     if (p.code) link(card,"Code ↗",p.code);
   }
