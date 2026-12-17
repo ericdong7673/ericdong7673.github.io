@@ -146,5 +146,7 @@ const profile = {
   ],
   honors: [
     // { date: "2026", text: "Award, Organization" },
+    {date: "Mar. 2021 - Feb. 2026", text: "Full tuition Academic Scholarship, Seoul National University of Science and Technology"},
+    {date: "Mar. 2026 - in progress", text: "Government Scholarship, Ulsan National Institute of Science and Technology"},
   ],
 };
