@@ -72,12 +72,14 @@ p,ul {margin:0}
 .info p {margin-top:5px}
 .job {display:flex; align-items:flex-start; gap:14px; font-size:15px; line-height:1.5}
 .job + .job {border-top:1px solid var(--line); margin-top:19px; padding-top:17px}
+#education .job + .job {margin-top:22px; padding-top:22px}
 .job-logo {flex:none; width:48px; aspect-ratio:1; border-radius:5px; overflow:hidden}
 .job-logo:empty {display:none}
 .job-logo img {display:block; width:100%; height:100%; object-fit:contain}
 /* Show the shield above the motto and the circular emblem left of the color key. */
 .job-logo img[src="logos/korea.png"] {width:117%; margin-left:-8.5%; object-fit:cover; object-position:center top}
 .job-logo img[src="logos/seoultech.png"] {object-fit:cover; object-position:left center; border-radius:50%}
+.job-logo img[src="logos/cbsh.png"] {border-radius:50%}
 .job h3 {font-size:17px; line-height:1.4; font-weight:650; letter-spacing:normal}
 .job .info p {margin:0}
 .job-meta {color:var(--soft)}

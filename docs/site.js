@@ -87,22 +87,23 @@ function timeline(parent,title,entries,id,showEmpty=false) {
     else element(row,"span","",entry.text);
   }
 }
-function experience(parent,isCV) {
-  if (isCV && !profile.experience.length) return;
-  const group = section(parent,"Experience",isCV ? "" : "experience");
-  for (const job of profile.experience) {
+function records(parent,heading,entries,id) {
+  if (!id && !entries.length) return;
+  const group = section(parent,heading,id);
+  for (const entry of entries) {
     const row = element(group,"article","job");
-    if (job.logo && !isCV) image(element(row,"div","job-logo"),job.logo);
+    if (entry.logo && id) image(element(row,"div","job-logo"),entry.logo);
     const info = element(row,"div","info");
     const title = element(info,"h3");
-    if (job.url) link(title,job.text,job.url);
-    else title.textContent = job.text;
-    if (job.organization) element(info,"p","",job.organization);
-    if (job.date) element(info,"p","job-meta",job.date);
-    if (job.location) element(info,"p","job-meta",job.location);
-    if (job.details?.length) {
+    if (entry.url) link(title,entry.text,entry.url);
+    else title.textContent = entry.text;
+    const subtitle = entry.degree || entry.organization;
+    if (subtitle) element(info,"p","",subtitle);
+    if (entry.date) element(info,"p","job-meta",entry.date);
+    if (entry.location) element(info,"p","job-meta",entry.location);
+    if (entry.details?.length) {
       const list = element(info,"ul","job-details");
-      for (const detail of job.details) element(list,"li","",detail);
+      for (const detail of entry.details) element(list,"li","",detail);
     }
   }
 }
@@ -168,19 +169,19 @@ if (profile.photo) {
   portrait.onerror = () => frame.remove();
   portrait.src = profile.photo;
 }
-timeline(home,"Education",profile.education,"education",true);
+records(home,"Education",profile.education,"education");
 timeline(home,"News",profile.news,"news");
 publications(home,false);
 projects(home,false);
-experience(home,false);
+records(home,"Experience",profile.experience,"experience");
 timeline(home,"Honors",profile.honors,"honors",true);
 link(nav,"CV",cvURL);
 const toolbar = element(cv,"div","toolbar");
 link(toolbar,"← Home","#about");
 element(toolbar,"button","","Print / Save PDF").onclick = () => window.print();
 intro(cv,true);
-timeline(cv,"Education",profile.education);
-experience(cv,true);
+records(cv,"Education",profile.education);
+records(cv,"Experience",profile.experience);
 publications(cv,true);
 projects(cv,true);
 timeline(cv,"Honors",profile.honors);

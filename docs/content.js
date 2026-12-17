@@ -87,12 +87,26 @@ const profile = {
   ],
 
   // 홈페이지에 표시할 학력, 경력, 수상 내역입니다. 비어 있어도 제목은 표시됩니다.
-  // 각 예시 앞의 // 를 지우고 날짜와 내용을 입력하세요. CV 파일과는 별개입니다.
+  // 학력은 학교명(text), 학위와 전공(degree), 기간(date), 학교 로고(logo)를 수정하세요.
   education: [
-    // { date: "2024 – 2026", text: "Degree, Department, University" },
-    { date: "2026 – now", text: "M.S. student, Dept of. Civil, Urban, Earth, and Environmental Engineering, UNIST" },
-    { date: "2021 – 2026", text: "Bachelor, Department of. Applied Artificial Intelligence, Seoul National University of Science and Technology" },
-    { date: "2017 – 2021", text: "Chungbuk Science High School" },
+    {
+      logo: "logos/unist.png",
+      text: "Ulsan National Institute of Science and Technology",
+      degree: "Master’s degree, Urban Infrastructure Engineering",
+      date: "Mar 2026 – Feb 2028",
+    },
+    {
+      logo: "logos/seoultech.png",
+      text: "Seoul National University of Science and Technology",
+      degree: "Bachelor’s degree, Dept. of Artificial Intelligence",
+      date: "Mar 2021 – Feb 2026",
+    },
+    {
+      logo: "logos/cbsh.png",
+      text: "Chungbuk Science High School",
+      degree: "",
+      date: "Mar 2017 – Feb 2020",
+    },
   ],
   // 경력을 추가하려면 아래 { ... }, 한 묶음을 복사하세요.
   // logo에는 docs 폴더 기준 경로를 적으세요. 로고가 없으면 ""로 두세요.
