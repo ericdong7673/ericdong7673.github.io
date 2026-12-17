@@ -144,6 +144,7 @@ function projects(parent,isCV) {
     if (p.website) link(title,p.title+" ↗",p.website);
     else title.textContent = p.title;
     element(card,"p","",p.description);
+    if (p.date) element(card,"p","date",p.date);
     if (p.code) link(card,"Code ↗",p.code);
   }
   if (!isCV && options.length > 1) {
