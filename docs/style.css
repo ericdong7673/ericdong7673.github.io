@@ -70,7 +70,9 @@ p,ul {margin:0}
 .cover[src="retail-vacancy.png"],
 .cover[src="Multi-Agent-Simulation.svg"] {object-fit:contain; background:#fff}
 .cover[src="exhibition-experience.png"] {object-fit:contain; background:#030e1a}
-.project p {margin-top:6px; color:var(--soft); font-size:15px}
+.project p {margin-top:2px; color:var(--soft); font-size:15px; line-height:1.5}
+.project h3 + p {margin-top:6px}
+.project p.date {margin-top:8px}
 .paper {display:flex; gap:25px; margin-top:24px; align-items:start}
 .teaser {width:24%; border-radius:6px}
 .info {min-width:0}
