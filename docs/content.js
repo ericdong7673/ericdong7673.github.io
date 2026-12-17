@@ -22,6 +22,8 @@ const profile = {
 
   news: [
     { date: "Oct 2026", text: "포트폴리오에 프로젝트 두 개를 추가했습니다.", url: "#projects" },
+    { date: "Mar 2026", text: "개인 홈페이지를 새롭게 단장했습니다.", url: "" },
+    { date: "Feb 2026", text: "개인 홈페이지를 새롭게 단장했습니다.", url: "" },
     { date: "Jan 2026", text: "개인 홈페이지를 새롭게 단장했습니다.", url: "" },
     { date: "Jun 2025", text: "포트폴리오에 프로젝트 두 개를 추가했습니다.", url: "#projects" },
     { date: "Jul 2024", text: "개인 홈페이지를 새롭게 단장했습니다.", url: "" },
