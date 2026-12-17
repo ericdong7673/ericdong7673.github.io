@@ -55,7 +55,7 @@ const profile = {
       website: "", code: "",
     },
     {
-      title: "Development of an AI-Based Policy Simulation and Evaluation System for Proactive Housing Policy in the Era of Low Fertility and Population Aging",
+      title: "Development of an AI-Based Policy Simulation and Evaluation System for Proactive Housing Policy",
       description: "LLM-Based social simulation for ex-ante housing policy evaluation",
       status: "Ongoing", image: "spatial.svg",
       website: "", code: "",
