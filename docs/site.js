@@ -49,7 +49,20 @@ function intro(container, isCV) {
   heading.lang = "en";
   const sub = [profile.role,profile.affiliation].filter(Boolean).join("  ·  ");
   if (sub) element(container,"p","role",sub);
-  if (!isCV) for (const paragraph of profile.bio) element(container,"p","bio",paragraph);
+  if (!isCV) {
+    const lab = profile.lab;
+    for (const paragraph of profile.bio) {
+      const p = element(container,"p","bio");
+      const start = lab?.name && lab.url ? paragraph.indexOf(lab.name) : -1;
+      if (start === -1) {
+        p.textContent = paragraph;
+        continue;
+      }
+      p.append(paragraph.slice(0, start));
+      link(p, lab.name, lab.url);
+      p.append(paragraph.slice(start + lab.name.length));
+    }
+  }
   if (profile.interests.length) {
     const tags = element(container,"ul","interests");
     for (const t of profile.interests) element(tags,"li","",t);

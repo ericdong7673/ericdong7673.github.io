@@ -7,6 +7,10 @@ const profile = {
   affiliation: "Ulsan National Institute of Science and Technology",
   photo: "profile.png",
   photoZoom: 1.75, // 1은 기본 크기입니다. 숫자가 클수록 얼굴이 크게 보입니다.
+  lab: {
+    name: "Urban Planning and Analytics Lab (UPA Lab)",
+    url: "https://sites.google.com/view/urbanplanninganalyticslab",
+  },
   bio: [
     " I am currently a M.S. student in Urban Planning and Analytics Lab (UPA Lab) at UNIST, advised by Prof. Jeongseob Kim.",
     " My research focuses on understanding the complex dynamics between built environment and socioeconomic activities in urban phenomena through AI. I am particularly interested in Generative Agent-Baesd Modeling methodologies for social simulation.",
