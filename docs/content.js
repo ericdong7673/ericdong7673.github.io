@@ -94,7 +94,7 @@ const profile = {
       description: [
         "[- Shinmyeong: Neurofeedback Media Art Using Audience EEG Data](https://blog.naver.com/arko_korea/223750833914)",
         "- Work with Arts Council Korea & EASTHug",
-        "Research Assistant(EEG Data Scientist), SNUST [Human-centered Artificial Intelligence (HAI) Lab](https://hai.seoultech.ac.kr/research/project/166.html)",
+        "- Research Assistant(EEG Data Scientist), SNUST [Human-centered Artificial Intelligence (HAI) Lab](https://hai.seoultech.ac.kr/research/project/166.html)",
       ],
       date: "Jun 2021 – Dec 2021",
       status: "Completed", image: "exhibition-experience.png",
