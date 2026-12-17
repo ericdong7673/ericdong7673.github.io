@@ -57,7 +57,7 @@ const profile = {
     {
       title: "Development of an AI-Based Policy Simulation and Evaluation System for Proactive Housing Policy",
       description: "Work with Ministry of Education",
-      status: "Ongoing", image: "spatial.svg",
+      status: "Ongoing", image: "Multi-Agent-Simulation.svg",
       website: "", code: "",
     },
     {
