@@ -16,7 +16,7 @@ const profile = {
     "  My research focuses on understanding the complex dynamics between built environment and socioeconomic activities in urban phenomena through AI. I am particularly interested in Generative Agent-Baesd Modeling methodologies for social simulation. Ultimately, I aim to contribute to establishing a Planning Support System.",
     "  If you have any questions or would like to discuss ideas, feel free to reach out via email! (donggyuyeo@unist.ac.kr)",
   ],
-  interests: ["AI for Urban Planning", "Social Simulation", "Planning Support System"],
+  interests: ["GeoAI", "AI for Urban Planning", "Social Simulation", "Planning Support System"],
 
   email: "donggyuyeo@unist.ac.kr",
   scholar: "",    // Google Scholar 프로필 전체 주소
