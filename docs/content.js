@@ -91,21 +91,21 @@ const profile = {
       description: [
         "[- Shinmyeong: Neurofeedback Media Art Using Audience EEG Data](https://blog.naver.com/arko_korea/223750833914)",
         "- Work with Arts Council Korea & EASTHug",
-        "- Research Assistant(EEG Data Scientist), SNUST [Human-centered Artificial Intelligence (HAI) Lab](https://hai.seoultech.ac.kr/research/project/166.html)",
+        "- Research Assistant(EEG Data Scientist), SNUST Human-centered Artificial Intelligence (HAI) Lab",
       ],
       date: "Jun 2021 – Dec 2021",
       status: "Completed", image: "exhibition-experience.png",
-      website: "", code: "",
+      website: "https://hai.seoultech.ac.kr/research/project/166.html", code: "",
     },
     {
       title: "VR, EP, EEG, MRI Data Aggregation for Digital Dementia Biomarker",
       description: [
         "- Work with National Research Foundation of Korea(NRF) & Hanyang University Hospital",
-        "- Research Assistant, SNUST [Human-centered Artificial Intelligence (HAI) Lab](https://hai.seoultech.ac.kr/research/project/168.html)",
+        "- Research Assistant, SNUST Human-centered Artificial Intelligence (HAI) Lab",
       ],
       date: "Jun 2021 – Feb 2022",
       status: "Completed", image: "dementia-biomarker.png",
-      website: "", code: "",
+      website: "https://hai.seoultech.ac.kr/research/project/168.html", code: "",
     },
   ],
 
