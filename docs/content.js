@@ -161,6 +161,7 @@ const profile = {
     {
       logo: "logos/seoultech.png",
       text: "Research Internship @ Human-centered AI Lab",
+      url: "https://hai.seoultech.ac.kr/board/news/12.html",
       organization: "Seoul National University of Science and Technology",
       date: "Mar 2021 – Feb 2022",
       location: "Seoul, South Korea",
