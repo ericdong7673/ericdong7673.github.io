@@ -182,10 +182,10 @@ const profile = {
     },
     {
       date: "Dec 2018",
-      text: "Gold Prize (High School Division)",
+      text: "Gold Prize (1st Prize in High School Division)",
       event: "9th National Student Essay Contest on the Polar Regions",
-      detail: "President’s Award, Korea Supporters Association for Polar Research",
-      url: "https://dongascience.com/ko/news/25871",
+      detail: "Awarded by the President of the Korea Supporters Association for Polar Research",
+      url: "https://www.dongascience.com/en/news/25871",
     },
     {
       date: "Sep 2018",
