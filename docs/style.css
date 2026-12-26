@@ -59,6 +59,8 @@ p,ul {margin:0}
 .links a:hover {color:var(--blue)}
 .timeline {display:grid; gap:12px; list-style:none; padding:0}
 .timeline li {display:grid; grid-template-columns:116px 1fr; align-items:baseline; gap:12px; font-size:15.5px}
+.timeline strong {color:var(--ink); font-weight:600}
+.timeline .job-meta {font-size:.95em; line-height:1.5}
 .date {color:var(--soft); font-size:15px; font-weight:500; font-variant-numeric:tabular-nums}
 .filter {position:absolute; right:0; top:34px; gap:20px}
 .filter button {font-size:14px; color:var(--soft); padding:3px 0; border-bottom:2px solid transparent}
@@ -131,6 +133,7 @@ footer.wrap {color:var(--soft); border-top:1px solid var(--line); margin-top:16p
   .interests {gap:6px}
   .interests li {padding:2px 9px; font-size:13px}
   .bar {gap:10px}
+  nav a[href="#honors"] {max-width:4.9em; white-space:normal; line-height:1.15}
   .brand svg {width:37px}
   section {padding:26px 0 30px}
   h2 {font-size:26px; margin-bottom:18px}
@@ -146,6 +149,7 @@ footer.wrap {color:var(--soft); border-top:1px solid var(--line); margin-top:16p
   .brand {display:none}
   nav {column-gap:5px; font-size:clamp(12px,3.6vw,14px)}
   #theme {width:26px}
+  .bar {gap:6px}
 }
 @media print {
   :root, :root[data-theme=dark] {color-scheme:light; --bg:white; --ink:black; --body:#222; --soft:#333; --blue:#174a83}

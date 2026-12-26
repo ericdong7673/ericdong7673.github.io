@@ -168,9 +168,38 @@ const profile = {
       details: ["Dept. of Artificial Intelligence", "Supervisor: Prof. Kyoungwon Seo"],
     },
   ],
+  // 수상과 장학금은 최근 항목부터 작성하세요. url은 대회명에 연결됩니다.
   honors: [
-    // { date: "2026", text: "Award, Organization" },
-    {date: "2021 - 2026", text: "AIS Scholarship(Full tuition Academic Scholarship), Seoul National University of Science and Technology"},
-    {date: "2026 - now", text: "Government Scholarship, Ulsan National Institute of Science and Technology"},
+    {
+      date: "2026–Present",
+      text: "Government Scholarship",
+      detail: "Ulsan National Institute of Science and Technology",
+    },
+    {
+      date: "2021–2026",
+      text: "AIS Scholarship (Full-Tuition Academic Scholarship)",
+      detail: "Seoul National University of Science and Technology",
+    },
+    {
+      date: "Dec 2018",
+      text: "Gold Prize (High School Division)",
+      event: "9th National Student Essay Contest on the Polar Regions",
+      detail: "President’s Award, Korea Supporters Association for Polar Research",
+      url: "https://dongascience.com/ko/news/25871",
+    },
+    {
+      date: "Sep 2018",
+      text: "K-water President’s Award",
+      event: "Korea Junior Water Prize",
+      detail: "Korea Water Resources Corporation (K-water) · “Triple S” (team project)",
+      url: "https://kjwp.org/Kwater-사장상-라바크룸",
+    },
+    {
+      date: "Jul 2018",
+      text: "Excellence Award",
+      event: "Global Design Thinking Hackathon",
+      detail: "Organized by the Daejeon Education & Science Research Institute",
+      url: "https://www.yna.co.kr/view/AKR20180713117500063",
+    },
   ],
 };

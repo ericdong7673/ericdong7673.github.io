@@ -83,8 +83,17 @@ function timeline(parent,title,entries,id,showEmpty=false) {
   for (const entry of entries) {
     const row = element(list,"li");
     element(row,"span","date",entry.date);
-    if (entry.url) link(row,entry.text,entry.url);
-    else element(row,"span","",entry.text);
+    const info = element(row,"div");
+    if (entry.detail) {
+      element(info,"strong","",entry.text);
+      if (entry.event) {
+        info.append(", ");
+        if (entry.url) link(info,entry.event,entry.url);
+        else info.append(entry.event);
+      }
+      element(info,"p","job-meta",entry.detail);
+    } else if (entry.url) link(info,entry.text,entry.url);
+    else info.textContent = entry.text;
   }
 }
 function records(parent,heading,entries,id) {
@@ -187,8 +196,8 @@ records(home,"Education",profile.education,"education");
 timeline(home,"News",profile.news,"news");
 publications(home,false);
 projects(home,false);
+timeline(home,"Honors & Awards",profile.honors,"honors",true);
 records(home,"Experience",profile.experience,"experience");
-timeline(home,"Honors",profile.honors,"honors",true);
 link(nav,"CV",cvURL);
 const toolbar = element(cv,"div","toolbar");
 link(toolbar,"← Home","#about");
@@ -198,7 +207,7 @@ records(cv,"Education",profile.education);
 records(cv,"Experience",profile.experience);
 publications(cv,true);
 projects(cv,true);
-timeline(cv,"Honors",profile.honors);
+timeline(cv,"Honors & Awards",profile.honors);
 $("footer span").textContent = "© " + new Date().getFullYear() + " " + profile.name;
 
 function highlight(id) {
